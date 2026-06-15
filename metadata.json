@@ -1,0 +1,6 @@
+{
+  "name": "Restaurante Eloquente",
+  "description": "Website e menu digital interativo com pedidos diretos por WhatsApp para o Restaurante Eloquente na Amadora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
